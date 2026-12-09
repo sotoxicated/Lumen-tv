@@ -11,4 +11,4 @@ Downloads for the Lumen TV app.
 
 3. If asked, allow Downloader to install unknown apps, then select **Install**.
 
-The address always gives the newest version (currently 1.4.1).
+The address always gives the newest version (currently 1.6.0).
