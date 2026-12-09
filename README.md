@@ -7,8 +7,8 @@ Downloads for the Lumen TV app.
 1. Install **Downloader** (Amazon Appstore on Fire Stick, Play Store on Shield / Android TV).
 2. In Downloader, type this address and select **Go**:
 
-   `https://github.com/sotoxicated/lumen-tv/releases/latest/download/lumen-tv.apk`
+   `https://github.com/sotoxicated/lumen-tv/raw/main/lumen-tv.apk`
 
 3. If asked, allow Downloader to install unknown apps, then select **Install**.
 
-The address always gives the newest version.
+The address always gives the newest version (currently 1.4.0).
