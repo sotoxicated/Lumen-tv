@@ -2,6 +2,10 @@
 
 Downloads for the Lumen TV app.
 
+## [⬇ Download Lumen TV for Android (version 1.6.0)](https://github.com/sotoxicated/lumen-tv/raw/main/lumen-tv.apk)
+
+Backup link: [download from the GitHub file server](https://raw.githubusercontent.com/sotoxicated/lumen-tv/main/lumen-tv.apk)
+
 ## Fire Stick, Nvidia Shield, Android TV, phones
 
 1. Install **Downloader** (Amazon Appstore on Fire Stick, Play Store on Shield / Android TV).
